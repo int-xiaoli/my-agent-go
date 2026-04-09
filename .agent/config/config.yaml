@@ -1,5 +1,5 @@
 llm:
-  api_key: "sk-2053f2d5d0034d8397dd6a3bb6afe576"
+  api_key: "${DEEPSEEK_API_KEY}"
   api_base: "https://api.deepseek.com/v1"
   model: "deepseek"
 
